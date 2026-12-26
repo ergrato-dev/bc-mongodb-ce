@@ -1,5 +1,11 @@
 # Proyecto Semana 16 — Validación de Esquemas y Transacciones
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Aplica `$jsonSchema` para definir las reglas de validación del dominio asignado, e implementa al menos una transacción multi-documento que refleje una operación de negocio crítica.

@@ -2,6 +2,12 @@
 
 **Tema**: Operadores de comparación, `$in`, `$nin`, `$exists`, `$type`
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Diseña el esquema de datos de tu dominio asignado e implementa una serie
